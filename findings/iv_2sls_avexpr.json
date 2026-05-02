@@ -1,0 +1,99 @@
+{
+  "n": 63,
+  "n_protestant": 27,
+  "n_catholic": 36,
+  "religion_iv_horse_race": {
+    "log_gdp_2020": {
+      "education": {
+        "label": "protestant -> edu_1950 -> log GDP 2020",
+        "n": 61,
+        "first_stage_F": 10.71,
+        "first_stage_coef": 13.866,
+        "first_stage_se": 4.2365,
+        "second_stage_coef": 0.0434,
+        "second_stage_se": 0.0169,
+        "second_stage_t": 2.56,
+        "reduced_form_coef": 0.6016,
+        "reduced_form_p": 0.0684
+      },
+      "avexpr": {
+        "label": "protestant -> avexpr -> log GDP 2020",
+        "n": 63,
+        "first_stage_F": 9.61,
+        "first_stage_coef": 1.0924,
+        "first_stage_se": 0.3524,
+        "second_stage_coef": 0.629,
+        "second_stage_se": 0.2092,
+        "second_stage_t": 3.01,
+        "reduced_form_coef": 0.6872,
+        "reduced_form_p": 0.0359
+      }
+    },
+    "le_2020": {
+      "education": {
+        "label": "protestant -> edu_1950 -> Life expectancy 2020",
+        "n": 61,
+        "first_stage_F": 10.71,
+        "first_stage_coef": 13.866,
+        "first_stage_se": 4.2365,
+        "second_stage_coef": 0.107,
+        "second_stage_se": 0.1157,
+        "second_stage_t": 0.93,
+        "reduced_form_coef": 1.4843,
+        "reduced_form_p": 0.4185
+      },
+      "avexpr": {
+        "label": "protestant -> avexpr -> Life expectancy 2020",
+        "n": 63,
+        "first_stage_F": 9.61,
+        "first_stage_coef": 1.0924,
+        "first_stage_se": 0.3524,
+        "second_stage_coef": 2.0907,
+        "second_stage_se": 1.3744,
+        "second_stage_t": 1.52,
+        "reduced_form_coef": 2.2838,
+        "reduced_form_p": 0.2211
+      }
+    },
+    "tfr_2020": {
+      "education": {
+        "label": "protestant -> edu_1950 -> TFR 2020",
+        "n": 61,
+        "first_stage_F": 10.71,
+        "first_stage_coef": 13.866,
+        "first_stage_se": 4.2365,
+        "second_stage_coef": -0.0297,
+        "second_stage_se": 0.0227,
+        "second_stage_t": -1.31,
+        "reduced_form_coef": -0.4116,
+        "reduced_form_p": 0.2524
+      },
+      "avexpr": {
+        "label": "protestant -> avexpr -> TFR 2020",
+        "n": 63,
+        "first_stage_F": 9.61,
+        "first_stage_coef": 1.0924,
+        "first_stage_se": 0.3524,
+        "second_stage_coef": -0.4721,
+        "second_stage_se": 0.2655,
+        "second_stage_t": -1.78,
+        "reduced_form_coef": -0.5157,
+        "reduced_form_p": 0.1479
+      }
+    }
+  },
+  "structural_avexpr_iv_for_education": {
+    "label": "avexpr -> edu_1950 -> log GDP 2020",
+    "n": 61,
+    "first_stage_F": 37.13,
+    "first_stage_coef": 7.3799,
+    "first_stage_se": 1.2111,
+    "second_stage_coef": 0.0844,
+    "second_stage_se": 0.0125,
+    "second_stage_t": 6.74,
+    "reduced_form_coef": 0.623,
+    "reduced_form_p": 0.0
+  },
+  "script": "scripts/iv_2sls_avexpr.py",
+  "produced": "2026-05-02"
+}
